@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tree-brief"
+version = "0.1.0"
+description = "Render Git directory trees for onboarding docs with a predictable line budget."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.scripts]
+tree-brief = "tree_brief:main"
+
+[tool.setuptools]
+py-modules = ["tree_brief"]
